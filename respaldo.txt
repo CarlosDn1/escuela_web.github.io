@@ -1,0 +1,94 @@
+<div class="info1">
+
+  <div class="text-info">
+    <img src="img/img5.jpg" />
+    <p>Juicios orales en materia penal</p>
+  </div>
+
+  <div class="text-info">
+    <img src="img/img6.jpg" />
+    <p>Crminologia</p>
+  </div>
+
+  <div class="text-info">
+    <img src="img/img7.jpg" />
+    <p>Cadena de custodia</p>
+  </div>
+
+  <div class="text-info">
+    <img src="img/img8.jpg" />
+    <p>Perfilación criminal</p>
+  </div>
+
+  <div class="text-info">
+    <img src="img/img9.jpg" />
+    <p>Técnicas de interrogatorio</p>
+  </div>
+
+  <div class="text-info">
+    <img src="img/img10.jpg" />
+    <p>Argumentación jurídica</p>
+  </div>
+
+</div>
+
+
+.info1 {
+  width: 80%;
+  display: flex;
+  z-index:3;
+  flex-wrap: wrap;
+  text-align: center;
+  margin: auto;
+  justify-content: space-around;
+}
+
+.info1 .text-info{
+  width: 26%;
+  height: 60vh;
+  background-color: #fff;
+  top:5%;
+  left:5%;
+  border-radius: 20px;
+  padding:10px;
+  color: #333;
+  box-shadow: 1px 1px 20px #999;
+  margin:20px;
+  position: relative;
+}
+
+.info1 .text-info img{
+  height:100%;
+  width:100%;
+  border-radius: 20px;
+}
+
+.info1 .text-info .fondoTransparente{
+  border-radius: 20px;
+  height:96%;
+  width:95%;
+  position: absolute;
+  background: #0575E6;  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #021B79, #0575E6);  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, #021B79, #0575E6); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  top:2%;
+  opacity:0.5;
+  display:none;
+}
+
+.info1 .text-info p{
+  position: absolute;
+  bottom: 1%;
+  background: #333;
+  color: #f2f2f2;
+  width: 95%;
+  border-radius: 5px;
+  height:14%;
+  padding-top:8%;
+  font-weight: bold;
+  opacity:0.9;
+}
+
+.info1 .text-info:hover{
+
+}

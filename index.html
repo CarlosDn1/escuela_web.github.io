@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA_Compatible" content="IE=edge">
+    <!--page-icon------------>
+    <link rel="shortcut icon" href="img/logo1.png">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/9afcaee02c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/owlcarousel.css" />
+    <!--owlcarousel-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>CE-ULDP</title>
+  </head>
+  <body>
+
+    <div class="bodyTransparent" id="bodyTransparent" onClick="closeMenu()"></div>
+
+    <div class="modal" id="modal" >
+      <div class="backdrop" onclick="closeModal()">
+
+      </div>
+      <div class="info" id="modal_text">
+      </div>
+    </div>
+
+    <!-- <div class="spinerContainer" id="spiner"> 
+      <div class="lds-dual-ring"></div>
+      <h3>CE-ULDP - Cargando...</h3>
+    </div> -->
+
+    <nav id="navbar">
+      <div class="contenedor">
+        <div class="logo">
+          <img src="img/logo3.png" alt="logo2.png">
+        </div>
+
+        <div class="menu" id="menuBurguer">
+          <a href="#" onClick="closeMenu()"><i class="fa-solid fa-house-chimney"></i>&nbsp;Inicio</a>
+          <a href="#inscripciones" onClick="closeMenu()"><i class="fa-solid fa-pen"></i>&nbsp;Inscripciones</a>
+          <a href="pages/nosotros.html"><i class="fa-solid fa-people-group"></i>&nbsp;Nosotros</a>
+          <a href="#planE" onClick="closeMenu()"><i class="fa-solid fa-chalkboard-user"></i>&nbsp;Plan&nbsp;De&nbsp;Estudios&nbsp;</a>
+          <a href="utils/reglamentoCEULDP.pdf" target="_blank"><i class="fa-solid fa-book-bookmark"></i>&nbsp;Reglamento</a>
+        </div>
+
+        <div class="burguer" id="burguer" onClick="openMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+
+    </nav>
+
+    <header id="header">
+      <div class="slideshow-container">
+
+        <div class="mySlides fade">
+            <div class="numbertext">1 / 3</div>
+            <img src="img/img1.jpg" style="min-width: 100%; height:100vh;">
+            <div class="text">
+              <h2><br><br> Contamos con más de 15 años de experiencia, responsabilidad y compromiso en la formacion de licenciados en derecho.</h2><br><br>
+              <p></p>
+            </div>
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">2 / 3</div>
+            <img src="img/img2.jpg" style="min-width: 100%; height:100vh;">
+            <div class="text">
+              <h2></h2><br><br>
+              <p>Al estudiar en CE-ULDP te integras a una comunidad estudiantil comprometida con el desarrollo profesional y con la responsabilidad que en la actualidad representa la Ciencia Jurídica.</p>
+            </div>
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">3 / 3</div>
+            <img src="img/img3.jpg" style="min-width: 100%; height:100vh;">
+            <div class="text"><br><br><br><br>
+              <h2>Presentaste examen en UNAM / UAM / UAEM y no alcanzaste lugar? Acude con nosotros, te ofrecemos descuentos especiales.</h2><br><br>
+              <p></p>
+            </div>
+        </div>
+
+        <div class="fondoTransparente">
+        </div>
+
+        <!--
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+      -->
+
+        <div class="dots-header" style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+
+
+        <div class="wave" style="height: 150px; overflow: hidden;"><svg viewBox="0 0 500 150" preserveAspectRatio="none"
+                  style="height: 100%; width: 100%;">
+                  <path d="M0.00,49.98 C150.00,150.00 349.20,-50.00 500.00,49.98 L500.00,150.00 L0.00,150.00 Z"
+                      style="stroke: none; fill: #fff;"></path>
+      </svg></div>
+    </div>
+    </header>
+
+
+    <div class="info1">
+      <div class="card1">
+        <div class="card2">
+          <h2><i class="fa-solid fa-graduation-cap"></i>&nbsp;Cursa en 3 años la Licenciatura de Derecho</h2> <br>
+          <h3>Licenciatura en Derecho incorporada a la SEP</h3><br><br><br><br>
+          <h2><i class="fa-solid fa-school"></i>&nbsp;Con&nbsp;reconocimiento oficial</h2><br>
+          <h2>RVOE: 2005649</h2><br>
+          <h3>Fecha: 24 de octubre del 2005</h3>
+
+        </div>
+         <object class="svgescuela" data="svg/escuela.svg" style="align:center; margin:auto;"> </object>
+      </div>
+    </div>
+
+    <br><br><br><br><br>
+
+    <div class="info2">
+      <div class="card">
+        <h2><i class="fa-solid fa-calendar-days"></i>&nbsp;Plan cuatrimestral</h2> <br>
+        <h3>9 Cuatrimestres (3 Años)</h3><br><br><br>
+
+        <h3>Horario Matutino: <span>8 am - 1 pm</span> </h3><br>
+        <h3>Horario Vespertino: <span>5 pm - 10 pm</span> </h3>
+        <br><br><br>
+      </div>
+    </div>
+    <br><br><br><br><br>
+
+    <div class="info3">
+      <div class="card">
+        <i class="fa-solid fa-person-chalkboard"></i><br>
+        <h3>Personal docente capacitado.</h3><br>
+        <p>Instructores con amplia trayectoria profesional, laboral y docente.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-clock"></i> <br>
+        <h3>Horarios flexibles</h3><br>
+        <p>Contamos con horario matutino, vespertino y mixto.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-credit-card"></i><br>
+        <h3>El coste mas bajo en colegiaturas</h3><br>
+        <p>Te ofrecemos los costos más bajos, becas y descuentos.</p>
+      </div>
+    </div>
+
+    <br><br><br><br>
+
+    <h1 class="h1Inscripciones" id="inscripciones"><i class="fa-solid fa-pen"></i>&nbsp;Inscripciones</h1>
+    <div class="info4">
+      <div class="containerinfo4">
+
+        <div class="card">
+          <h2><i class="fa-solid fa-pen"></i>&nbsp;Inscripciones abiertas</h2>
+          <div class="card2">
+            <div>
+                <h3><i class="fa-solid fa-calendar-days"></i>&nbsp;Periodos de inscripcion y reinscripcion</h3><br>
+                <p><i class="fa-solid fa-check"></i>&nbsp;Enero</p>
+                <p><i class="fa-solid fa-check"></i>&nbsp;Mayo</p>
+                <p><i class="fa-solid fa-check"></i>&nbsp;Septiembre</p>
+            </div><br><br><br>
+            <div>
+                <h3><i class="fa-solid fa-play"></i>&nbsp;Iniciamos cuatrimestre</h3><br>
+                <p><i class="fa-solid fa-check"></i>&nbsp;Febrero</p>
+                <p><i class="fa-solid fa-check"></i>&nbsp;Junio</p>
+                <p><i class="fa-solid fa-check"></i>&nbsp;Octubre</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="img">
+          <img src="img/img12.jpg" alt="">
+        </div>
+
+      </div>
+    </div>
+
+    <div class="info5">
+
+      <div class="card">
+        <h2>Informes e inscripciones</h2>
+        <div class="card2">
+          <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+          <h3>Direccion</h3>
+          <p class="info">Av. Rio Consulado 516, colonia Tlatilco, Alcaldia Azcapotzalco, C.P. 02860</p><br><br>
+          <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+          <h3>Correo</h3>
+          <p class="info">vinc.se.ceuldp@gmail.com</p><br><br>
+          <span class="icon"><i class="fa-solid fa-phone"></i></span>
+          <h3>Contacto</h3>
+          <p class="info">(+52) 5551980839</p><br>
+          <hr>
+          <h3>Convenio</h3>
+          <p>Centro Cultural Jurídico de México
+            JOSE ANTONIO ALZATE #44 COL. SANTA MARIA LA RIBERA DELEGACIÓN CUAUHTÉMOC</p><br>
+          <p class="info">5551980839</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Requisitos</h2><br><br><br>
+        <div class="card2">
+          <p class="infoP"><i class="fa-solid fa-check"></i>&nbsp;Acta de nacimiento (Original y copia)</p><br>
+          <p class="infoP"><i class="fa-solid fa-check"></i>&nbsp;Certificado de bachillerato (Original y copia)</p><br>
+          <p class="infoP"><i class="fa-solid fa-check"></i>&nbsp;4 Fotografias tamaño infantil</p><br>
+          <p class="infoP"><i class="fa-solid fa-check"></i>&nbsp;Comprobante de domicilio</p><br>
+          <p class="infoP"><i class="fa-solid fa-check"></i>&nbsp;CURP (copia)</p><br>
+          <p class="infoP"><i class="fa-solid fa-check"></i>&nbsp;INE (copia)</p><br>
+        </div>
+      </div>
+
+    </div>
+
+    <h1 class="planEstudiosh1" id="planE"><i class="fa-solid fa-book-bookmark"></i>&nbsp;Plan de estudios</h1>
+
+
+
+  <div class="planEstudios">
+    <div class="contenedor">
+
+      <div class="part">
+        <div class="card">
+          <h2 onclick="openInfo(1)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Primer Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre1">
+            <ul>
+                <li><i class="fa-solid fa-circle-check"></i>&nbsp;Introducción al estudio del Derecho</li>
+                <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Romano I</li>
+                <li><i class="fa-solid fa-circle-check"></i>&nbsp;Metodología Jurídica</li>
+                <li><i class="fa-solid fa-circle-check"></i>&nbsp;Sociología</li>
+                <li><i class="fa-solid fa-circle-check"></i>&nbsp;Introducción a la Informática Jurídica</li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(2)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Segundo Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre2">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Civil I</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Romano II</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Elementos de Economía</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Sistemas Jurídicos Contemporáneos</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Penal I </li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(3)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Tercer Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre3">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Civil II</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Teoría General del Estado</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Mercantil I</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Teoría General del Proceso</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Penal II</li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(4)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Cuarto Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre4">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Civil III</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Ciencia Política</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Mercantil II</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Procesal Civil I</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Procesal Penal</li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(5)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Quinto Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre5">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Civil IV</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Constitucional</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Corporativo I</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Procesal Civil II</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Ejecutivo Penal</li>
+            </ul><br><br>
+          </div>
+        </div>
+      </div>
+
+      <div class="part">
+        <div class="card">
+          <h2 onclick="openInfo(6)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Sexto Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre6">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Administrativo I</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Garantías Individuales</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Corporativo II</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Procesal Mercantil</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Justicia de Menores</li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(7)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Séptimo Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre7">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Administrativo II</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Juicio de Amparo</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Económico</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Fiscal</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Laboral</li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(8)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Octavo Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre8">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Contencioso Administrativo</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Internacional Público</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Bancario y Bursátil</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Procesal Fiscal</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho de la Seguridad Social</li>
+            </ul><br><br>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 onclick="openInfo(9)"><i class="fa-solid fa-circle-plus"></i>&nbsp;Noveno Cuatrimestre</h2>
+          <div class="card2" id="desplegarInfoCuatrimestre9">
+            <ul>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Filosofía del Derecho</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Internacional Privado</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Ecológico</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Agrario</li>
+              <li><i class="fa-solid fa-circle-check"></i>&nbsp;Derecho Procesal Laboral</li>
+            </ul><br><br>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <br><br><br><br>
+  </div>
+
+
+<br><br><br><br>
+<h2 class="h2instalaciones"><i class="fa-solid fa-school"></i>&nbsp;Contamos con comodas instalaciones</h2><br><br>
+<div class="galeria">
+  <div>
+    <img src="img/img13.jpeg" alt="">
+  </div>
+  <div>
+    <img src="img/img14.jpeg" alt="">
+  </div>
+</div>
+
+<br><br><br><br>
+
+<h1 class="sliderh1"><i class="fa-solid fa-scroll"></i>&nbsp;Ademas en convenio con el</h1>
+<div class="logoCentro">
+  <img src="img/logo4.png" alt="">
+</div>
+<div class="slider">
+  <div class="wrapper">
+    <div class="carousel owl-carousel" id="carousel">
+
+
+
+      <!-- <div class="card" id="c1">
+        <div class="text">
+          <br>
+          <h3>JUICIOS ORALES EN MATERIA PENAL</h3>
+        </div>
+      </div>
+      <div class="card" id="c2">
+        <div class="text">
+          <br>
+          <h3>CRIMINOLOGIA</h3>
+        </div>
+      </div>
+      <div class="card" id="c3">
+        <div class="text">
+          <br>
+          <h3>ELABORACION DE CONTRATOS</h3>
+        </div>
+      </div>
+      <div class="card" id="c4">
+        <div class="text">
+          <br>
+          <h3>CUMPLIMIENTO DE OBLIGACIONES Y CONTABILIDAD BASICA</h3>
+        </div>
+      </div>
+      <div class="card" id="c5">
+        <div class="text">
+          <br>
+          <h3>DERECHO PROCESAL LABORAL</h3>
+        </div>
+      </div>
+      <div class="card" id="c6">
+        <div class="text">
+          <br>
+          <h3>JUCIOS ORALES EN MATERIA CIVIL</h3>
+        </div>
+      </div>
+      <div class="card" id="c7">
+        <div class="text">
+          <br>
+          <h3>JUICIOS ORALES EN MATERIA FAMILIAR</h3>
+        </div>
+      </div> -->
+
+    </div>
+  </div>
+</div>
+
+<div class="whatsappDiv">
+  <a href="https://wa.me/525532763796?text=Hola estoy interesado en la carrera de derecho."> <i class="fa-brands fa-whatsapp"></i> </a>
+</div>
+
+<div class="fbDiv">
+  <a href="https://www.facebook.com/CE-ULDP-111549294864384"> <i class="fa-brands fa-facebook"></i> </a>
+</div>
+
+
+<br><br><br><br>
+<footer>
+  <div class="">
+    <h2><i class="fa-solid fa-location-dot"></i>&nbsp;Direccion:</h2> <br>
+    <p>Av. Rio Consulado 516, colonia Tlatilco, alcaldia Azcapotzalco, C.P. 02860</p><br>
+    <h2><i class="fa-solid fa-envelope-circle-check"></i>&nbsp;Correo:</h2>
+    <p>vinc.se.ceuldp@gmail.com</p><br>
+    <h2><i class="fa-brands fa-whatsapp"></i>&nbsp;Whatsapp:</h2>
+    <p>5532763796</p><br>
+    <hr class="hrfooter">
+  </div>
+
+  <div class="">
+    <h2><i class="fa-solid fa-school"></i>&nbsp;CE-ULDP</h2><br>
+    <h4>CENTRO UNIVERSITARIO PARA EL LIDERAZGO Y DESARROLLO PROFESIONAL
+      ESCUELA DE DERECHO</h4><br>
+    <p>Escuela de derecho CE-ULDP estudia con nostros la carrera de : Licenciatura en Derecho en 3 años. <br>Con reconocimiento de validez oficial.</p><br>
+    <h2><i class="fa-solid fa-school"></i>&nbsp;RVOE: 2005649</h2>
+  </div>
+
+
+</footer>
+<h3 class="footerh3">CE-ULDP Todos los derechos reservados &copy;</h3>
+
+<!--NAV CSS & JS-->
+<style media="screen">
+nav{
+  width:100%;
+  height: 90px;
+  background: transparent;
+  padding-left: 20px;
+  padding-right:20px;
+  padding: 10px;
+  position:fixed;
+  z-index:4;
+}
+
+.disclaimer{
+  display: none;
+}
+
+</style>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
